@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mi Guia de Negocio//Recordatorio de pedido//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:recordatorio-pedido-jueves-2026@mi-guia-negocio
+DTSTAMP:20260802T200000Z
+DTSTART;TZID=America/Mexico_City:20260806T090000
+DTEND;TZID=America/Mexico_City:20260806T091500
+RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH;COUNT=53
+SUMMARY:¡Es día de hacer tu pedido!
+DESCRIPTION:No te quedes sin producto.\n\nRealiza tu pedido desde Heishop o contacta a tu asesora si necesitas ayuda.\n\nHeishop: https://conoce.heishop.mx/
+LOCATION:Heishop
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Es momento de realizar tu pedido.
+END:VALARM
+END:VEVENT
+END:VCALENDAR
